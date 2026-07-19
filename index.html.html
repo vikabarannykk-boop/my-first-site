@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<style>
+    button {
+        background-color: white;
+        color: black;
+        border: 2px solid gray;
+        padding: 10px 20px;
+        margin: 5px;
+        border-radius: 10px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: lightgray;
+    }
+</style>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+<body>
+
+    <style>
+        button {
+            background-color: white;
+            color: black;
+            border: 2px solid gray;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: lightgray;
+        }
+    </style>
+
+
+    <h1 id="h1">Літо</h1>
+
+    <p id="season">
+        Літо — це найтепліша й найсонячніша пора року, коли природа розквітає, діти мають канікули, багато відпочивають,
+        подорожують і проводять час із друзями та родиною. Улітку достигають смачні ягоди, фрукти й овочі, можна
+        купатися в річці чи морі, засмагати на сонці та насолоджуватися теплими й довгими днями.
+    </p>
+
+    <img id="myImage" src="https://uainfo.org/static/ckef/img/1_15913.jpg" width="300px">
+
+    <br><br>
+
+    <button onclick="winter()">Зима</button>
+    <button onclick="spring()">Весна</button>
+    <button onclick="summer()">Літо</button>
+    <button onclick="autumn()">Осінь</button>
+
+
+    <script>
+
+        let heading1 = document.getElementById("h1")
+        let season = document.getElementById("season")
+
+
+        function winter() {
+            heading1.innerHTML = "Зима";
+
+            season.innerHTML = "Зима — це найхолодніша пора року, коли землю вкриває білий сніг, дерева стоять у сріблястому інеї, а діти із задоволенням катаються на санчатах, лижах і ковзанах. Узимку люди святкують новорічні та різдвяні свята, ліплять сніговиків, грають у сніжки й насолоджуються красою зимової природи.";
+
+            heading1.style.color = "blue";
+            season.style.color = "darkblue";
+            document.body.style.backgroundColor = "lightblue";
+
+            document.getElementById("myImage").src =
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0r4NKtBpPS7lcjDjkqOFt3_PI_5lE5ksfhns2Kyy8XQ&s=10";
+        }
+
+
+        function spring() {
+            heading1.innerHTML = "Весна";
+
+            season.innerHTML = "Весна — це чудова пора року, коли природа прокидається після зими, розквітають квіти, зеленіють дерева, прилітають птахи, а сонце світить усе яскравіше й тепліше.";
+
+            heading1.style.color = "green";
+            season.style.color = "darkgreen";
+            document.body.style.backgroundColor = "lightgreen";
+
+            document.getElementById("myImage").src =
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR44uCM29OaamdHdueClEUy3puSI5K9NEujmyqCboy39Q&s=10";
+        } function summer() {
+
+            heading1.innerHTML = "Літо";
+
+            season.innerHTML = "Літо — це найтепліша та найяскравіша пора року, коли світить лагідне сонце, цвітуть різнокольорові квіти, достигають смачні ягоди й фрукти, а діти мають довгоочікувані канікули та багато часу для відпочинку. Улітку люди купаються в річках і морях, подорожують, гуляють на природі, грають у різні ігри, насолоджуються теплими днями та створюють багато щасливих спогадів.";
+
+            heading1.style.color = "darkorange";
+            season.style.color = "brown";
+            document.body.style.backgroundColor = "lightyellow";
+
+            document.getElementById("myImage").src =
+                "https://uainfo.org/static/ckef/img/1_15913.jpg";
+
+        }
+
+
+        function autumn() {
+
+            heading1.innerHTML = "Осінь";
+
+            season.innerHTML = "Осінь — це золота пора року, коли листя на деревах змінює свій колір, достигає врожай фруктів і овочів, а природа поступово готується до зими. Восени часто йдуть дощі, птахи відлітають у теплі краї, а люди милуються яскравими барвами осінньої природи та збирають гриби й ягоди.";
+
+            heading1.style.color = "darkred";
+            season.style.color = "brown";
+            document.body.style.backgroundColor = "lightpink";
+
+            document.getElementById("myImage").src =
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV9mpt_5seO2fXUojs3kgYsrs-a8RsmWqwAWSwU_Tjaw&s=10";
+
+        }
+
+    </script>
+
+    <p>The paragraph above was changed by a script.</p>
+
+</body>
+
+</html>
